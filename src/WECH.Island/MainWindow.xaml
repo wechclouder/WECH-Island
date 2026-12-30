@@ -1,0 +1,3 @@
+<Window x:Class="WechIsland.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="WECH Island" WindowStyle="None" AllowsTransparency="True" Background="Transparent" ShowInTaskbar="False" ShowActivated="False" ResizeMode="NoResize" Topmost="True" Width="80" Height="24" MinWidth="1" MinHeight="1" SizeToContent="Manual" WindowStartupLocation="Manual" UseLayoutRounding="True" SnapsToDevicePixels="True" />
+
+

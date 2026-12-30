@@ -1,0 +1,287 @@
+{
+  "checkedAt": "2026-12-30T14:43:06.0129737+03:00",
+  "processName": "WECH.Island",
+  "processId": 15432,
+  "logicalProcessorCount": 8,
+  "durationSeconds": 31.442,
+  "samples": 15,
+  "cpuPctTotalAverageWeighted": 1.2983,
+  "cpuPctTotal": {
+    "min": 0.0,
+    "mean": 1.3059,
+    "p50": 0.0945,
+    "p95": 6.8396,
+    "max": 6.8396
+  },
+  "workingSetMiB": {
+    "min": 124.91,
+    "mean": 129.8173,
+    "p50": 126.84,
+    "p95": 148.68,
+    "max": 148.68
+  },
+  "privateMiB": {
+    "min": 51.88,
+    "mean": 57.3627,
+    "p50": 52.97,
+    "p95": 79.09,
+    "max": 79.09
+  },
+  "gpu": {
+    "samples": 15,
+    "validEngineSamples": 15,
+    "maxPerProcessEnginePct": {
+      "min": 0.1813,
+      "mean": 2.5967,
+      "p50": 0.4178,
+      "p95": 12.7945,
+      "max": 12.7945
+    },
+    "dedicatedMiB": {
+      "min": 4.04,
+      "mean": 6.3333,
+      "p50": 4.04,
+      "p95": 15.7,
+      "max": 15.7
+    },
+    "sharedMiB": {
+      "min": 3.14,
+      "mean": 3.4733,
+      "p50": 3.14,
+      "p95": 5.14,
+      "max": 5.14
+    },
+    "note": "Windows GPU Engine and GPU Process Memory PDH counters filtered by exact pid prefix. Max engine utilization per sample; not total adapter GPU usage. Missing counters not assumed zero.",
+    "measurements": [
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.1813,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.2779,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.2999,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.3589,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.4537,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.3938,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.3678,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.3521,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.4224,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.4282,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 0.4178,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 1.1076,
+        "dedicatedMiB": 4.04,
+        "sharedMiB": 3.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 12.7945,
+        "dedicatedMiB": 15.19,
+        "sharedMiB": 4.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 11.4912,
+        "dedicatedMiB": 15.63,
+        "sharedMiB": 5.14,
+        "note": "per-process PDH counters"
+      },
+      {
+        "engines": 8,
+        "maxEnginePercent": 9.6032,
+        "dedicatedMiB": 15.7,
+        "sharedMiB": 5.14,
+        "note": "per-process PDH counters"
+      }
+    ]
+  },
+  "gameFpsImpact": "NOT_MEASURED",
+  "note": "CPU percent normalized to total logical processors; sample working set and private bytes include only WECH.Island; GPU is optional and limited to per-process engine counters; no game FPS conclusion.",
+  "measurements": [
+    {
+      "elapsedSeconds": 2.415,
+      "cpuPctTotal": 0.0809,
+      "workingSetMiB": 124.91,
+      "privateMiB": 51.97,
+      "handles": 656,
+      "threads": 21
+    },
+    {
+      "elapsedSeconds": 4.513,
+      "cpuPctTotal": 0.1861,
+      "workingSetMiB": 125.16,
+      "privateMiB": 51.88,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 6.575,
+      "cpuPctTotal": 0.0947,
+      "workingSetMiB": 125.32,
+      "privateMiB": 51.88,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 8.66,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 125.37,
+      "privateMiB": 52.0,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 10.721,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 125.41,
+      "privateMiB": 52.0,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 12.789,
+      "cpuPctTotal": 0.2833,
+      "workingSetMiB": 125.91,
+      "privateMiB": 52.24,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 14.854,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 126.79,
+      "privateMiB": 52.97,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 16.925,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 126.84,
+      "privateMiB": 52.97,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 18.986,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 126.84,
+      "privateMiB": 52.97,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 21.053,
+      "cpuPctTotal": 0.0945,
+      "workingSetMiB": 126.85,
+      "privateMiB": 52.97,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 23.12,
+      "cpuPctTotal": 0.0,
+      "workingSetMiB": 126.86,
+      "privateMiB": 52.97,
+      "handles": 651,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 25.198,
+      "cpuPctTotal": 1.3156,
+      "workingSetMiB": 127.83,
+      "privateMiB": 53.93,
+      "handles": 657,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 27.29,
+      "cpuPctTotal": 6.5378,
+      "workingSetMiB": 139.52,
+      "privateMiB": 72.69,
+      "handles": 652,
+      "threads": 19
+    },
+    {
+      "elapsedSeconds": 29.374,
+      "cpuPctTotal": 6.8396,
+      "workingSetMiB": 144.97,
+      "privateMiB": 77.91,
+      "handles": 660,
+      "threads": 20
+    },
+    {
+      "elapsedSeconds": 31.442,
+      "cpuPctTotal": 4.1567,
+      "workingSetMiB": 148.68,
+      "privateMiB": 79.09,
+      "handles": 676,
+      "threads": 21
+    }
+  ]
+}

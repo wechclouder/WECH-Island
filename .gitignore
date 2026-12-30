@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+release/
+.tools/
+*.user
+*.log
+.env*
+qa-private-screenshots/

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>WECH.Island</AssemblyName>
+    <RootNamespace>WechIsland</RootNamespace>
+    <Version>1.2.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../../scripts/wech-island.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Licenses/**/*.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <Compile Remove="Core/**/*.cs" />
+    <Compile Remove="Design/**/*.cs" />
+    <Compile Remove="Extras/**/*.cs" />
+    <Compile Include="Core/AudioNative.cs" />
+    <Resource Include="Music/Fonts/Manrope.ttf" />
+    <Resource Include="Music/Lens.ps" />
+    <None Update="Music/Fonts/OFL.txt" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
